@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebDesign Pro - Galería</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <!-- Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header con navegación fija -->
+    <header id="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <!-- Logo -->
+                <div class="logo">
+                    <h1><i class="fas fa-code"></i> WebDesign Pro</h1>
+                </div>
+                
+                <!-- Menú de navegación -->
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="../index.html" class="nav-link">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="galeria.html" class="nav-link active">Galería</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="presupuesto.html" class="nav-link">Presupuesto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contacto.html" class="nav-link">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Contenido principal -->
+    <main>
+        <!-- Sección Hero -->
+        <section id="hero" class="hero-section-small">
+            <div class="container">
+                <div class="hero-content">
+                    <h2>Galería de Proyectos</h2>
+                    <p>Descubre algunos de nuestros trabajos más destacados</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Galería -->
+        <section id="galeria" class="gallery-section">
+            <div class="container">
+                <!-- Filtros de categoría -->
+                <div class="gallery-filters">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="web">Sitios Web</button>
+                    <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
+                    <button class="filter-btn" data-filter="mobile">Apps Móviles</button>
+                </div>
+
+                <!-- Grid de la galería -->
+                <div class="gallery-grid" id="gallery-grid">
+                    <!-- Proyecto 1 -->
+                    <div class="gallery-item" data-category="web">
+                        <div class="gallery-image">
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=250&fit=crop&crop=center" alt="Proyecto 1 - Sitio Web Corporativo">
+                        </div>
+                        <div class="gallery-overlay">
+                            <div class="gallery-content">
+                                <h3>Sitio Web Corporativo</h3>
+                                <p>Desarrollo de sitio web para empresa de consultoría</p>
+                                <div class="gallery-buttons">
+                                    <button class="btn-view" onclick="openModal('modal1')">
+                                        <i class="fas fa-eye"></i> Ver
+                                    </button>
+                                    <button class="btn-link">
+                                        <i class="fas fa-external-link-alt"></i> Visitar
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Proyecto 2 -->
+                    <div class="gallery-item" data-category="ecommerce">
+                        <div class="gallery-image">
+                            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=400&h=250&fit=crop&crop=center" alt="Proyecto 2 - Tienda Online">
+                        </div>
+                        <div class="gallery-overlay">
+                            <div class="gallery-content">
+                                <h3>Tienda Online</h3>
+                                <p>E-commerce completo para venta de productos artesanales</p>
+                                <div class="gallery-buttons">
+                                    <button class="btn-view" onclick="openModal('modal2')">
+                                        <i class="fas fa-eye"></i> Ver
+                                    </button>
+                                    <button class="btn-link">
+                                        <i class="fas fa-external-link-alt"></i> Visitar
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Proyecto 4 -->
+                    <div class="gallery-item" data-category="web">
+                        <div class="gallery-image">
+                            <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=400&h=250&fit=crop&crop=center" alt="Proyecto 4 - Blog Personal">
+                        </div>
+                        <div class="gallery-overlay">
+                            <div class="gallery-content">
+                                <h3>App Móvil</h3>
+                                <p>Aplicación web progresiva para gestión de tareas</p>
+                                <div class="gallery-buttons">
+                                    <button class="btn-view" onclick="openModal('modal3')">
+                                        <i class="fas fa-eye"></i> Ver
+                                    </button>
+                                    <button class="btn-link">
+                                        <i class="fas fa-external-link-alt"></i> Visitar
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Proyecto 3 -->
+                    <div class="gallery-item" data-category="app">
+                        <div class="gallery-image">
+                            <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=400&h=250&fit=crop&crop=center" alt="Proyecto 3 - Aplicación Móvil">
+                        </div>
+                        <div class="gallery-overlay">
+                            <div class="gallery-content">
+                                <h3>Portfolio Personal</h3>
+                                <p>Sitio web portfolio para artista digital</p>
+                                <div class="gallery-buttons">
+                                    <button class="btn-view" onclick="openModal('modal4')">
+                                        <i class="fas fa-eye"></i> Ver
+                                    </button>
+                                    <button class="btn-link">
+                                        <i class="fas fa-external-link-alt"></i> Visitar
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Proyecto 5 -->
+                    <div class="gallery-item" data-category="ecommerce">
+                        <div class="gallery-image">
+                            <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=400&h=250&fit=crop&crop=center" alt="Proyecto 5 - Marketplace">
+                        </div>
+                        <div class="gallery-overlay">
+                            <div class="gallery-content">
+                                <h3>Marketplace</h3>
+                                <p>Plataforma de venta entre particulares</p>
+                                <div class="gallery-buttons">
+                                    <button class="btn-view" onclick="openModal('modal5')">
+                                        <i class="fas fa-eye"></i> Ver
+                                    </button>
+                                    <button class="btn-link">
+                                        <i class="fas fa-external-link-alt"></i> Visitar
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Proyecto 6 -->
+                    <div class="gallery-item" data-category="app">
+                        <div class="gallery-image">
+                            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=400&h=250&fit=crop&crop=center" alt="Proyecto 6 - Dashboard">
+                        </div>
+                        <div class="gallery-overlay">
+                            <div class="gallery-content">
+                                <h3>App de Delivery</h3>
+                                <p>Aplicación para pedidos de comida a domicilio</p>
+                                <div class="gallery-buttons">
+                                    <button class="btn-view" onclick="openModal('modal6')">
+                                        <i class="fas fa-eye"></i> Ver
+                                    </button>
+                                    <button class="btn-link">
+                                        <i class="fas fa-external-link-alt"></i> Visitar
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modales para vista detallada -->
+    <div id="modal1" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal1')">&times;</span>
+            <h3>Sitio Web Corporativo</h3>
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=300&fit=crop&crop=center" alt="Proyecto 1 completo" style="width:100%; height:300px; object-fit:cover;">
+            <p>Sitio web moderno y responsivo desarrollado para una empresa de consultoría. Incluye secciones de servicios, equipo, blog corporativo y formulario de contacto.</p>
+            <p><strong>Tecnologías:</strong> HTML5, CSS3, JavaScript, PHP</p>
+            <p><strong>Duración:</strong> 3 semanas</p>
+        </div>
+    </div>
+
+    <div id="modal2" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal2')">&times;</span>
+            <h3>Tienda Online</h3>
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&h=300&fit=crop&crop=center" alt="Proyecto 2 completo" style="width:100%; height:300px; object-fit:cover;">
+            <p>E-commerce completo con carrito de compras, sistema de pagos y gestión de inventario para productos artesanales.</p>
+            <p><strong>Tecnologías:</strong> WordPress, WooCommerce, MySQL</p>
+            <p><strong>Duración:</strong> 4 semanas</p>
+        </div>
+    </div>
+
+    <div id="modal3" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal3')">&times;</span>
+            <h3>App Móvil</h3>
+            <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=600&h=300&fit=crop&crop=center" alt="Proyecto 3 completo" style="width:100%; height:300px; object-fit:cover;">
+            <p>Aplicación web progresiva para gestión de tareas con sincronización en tiempo real y notificaciones push.</p>
+            <p><strong>Tecnologías:</strong> React, Node.js, MongoDB</p>
+            <p><strong>Duración:</strong> 6 semanas</p>
+        </div>
+    </div>
+
+    <div id="modal4" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal4')">&times;</span>
+            <h3>Portfolio Personal</h3>
+            <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=600&h=300&fit=crop&crop=center" alt="Proyecto 4 completo" style="width:100%; height:300px; object-fit:cover;">
+            <p>Portfolio creativo para artista digital con galería interactiva y animaciones CSS avanzadas.</p>
+            <p><strong>Tecnologías:</strong> HTML5, CSS3, JavaScript, GSAP</p>
+            <p><strong>Duración:</strong> 2 semanas</p>
+        </div>
+    </div>
+
+    <div id="modal5" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal5')">&times;</span>
+            <h3>Marketplace</h3>
+            <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=600&h=300&fit=crop&crop=center" alt="Proyecto 5 completo" style="width:100%; height:300px; object-fit:cover;">
+            <p>Plataforma de venta entre particulares con sistema de valoraciones, chat integrado y pasarela de pagos.</p>
+            <p><strong>Tecnologías:</strong> Vue.js, Laravel, MySQL</p>
+            <p><strong>Duración:</strong> 8 semanas</p>
+        </div>
+    </div>
+
+    <div id="modal6" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal6')">&times;</span>
+            <h3>App de Delivery</h3>
+            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&h=300&fit=crop&crop=center" alt="Proyecto 6 completo" style="width:100%; height:300px; object-fit:cover;">
+            <p>Aplicación completa para pedidos de comida con geolocalización, tracking en tiempo real y múltiples métodos de pago.</p>
+            <p><strong>Tecnologías:</strong> React Native, Firebase, Google Maps API</p>
+            <p><strong>Duración:</strong> 10 semanas</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>WebDesign Pro</h3>
+                    <p>Tu socio digital para el éxito online.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Calle Falsa 123, Madrid, España</p>
+                    <p><i class="fas fa-phone"></i> +34 900 123 456</p>
+                    <p><i class="fas fa-envelope"></i> info@webdesignpro.es</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Enlaces</h3>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="galeria.html">Galería</a></li>
+                        <li><a href="presupuesto.html">Presupuesto</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="#">Política de Privacidad</a></li>
+                        <li><a href="#">Términos de Uso</a></li>
+                        <li><a href="#">Aviso Legal</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 WebDesign Pro. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../js/gallery.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebDesign Pro - Contacto</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <!-- Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Leaflet CSS para el mapa -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+    <!-- Header con navegación fija -->
+    <header id="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <!-- Logo -->
+                <div class="logo">
+                    <h1><i class="fas fa-code"></i> WebDesign Pro</h1>
+                </div>
+                
+                <!-- Menú de navegación -->
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="../index.html" class="nav-link">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="galeria.html" class="nav-link">Galería</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="presupuesto.html" class="nav-link">Presupuesto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contacto.html" class="nav-link active">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Contenido principal -->
+    <main>
+        <!-- Sección Hero -->
+        <section id="hero" class="hero-section-small">
+            <div class="container">
+                <div class="hero-content">
+                    <h2>Contacto</h2>
+                    <p>Estamos aquí para ayudarte con tu proyecto digital</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Información de Contacto -->
+        <section id="contact-info" class="contact-info-section">
+            <div class="container">
+                <div class="contact-grid">
+                    <!-- Información de la empresa -->
+                    <div class="contact-details">
+                        <h3><i class="fas fa-building"></i> Nuestra Oficina</h3>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Dirección</h4>
+                                <p>Calle de Alcalá, 123<br>28009 Madrid, España</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Teléfono</h4>
+                                <p>+34 900 123 456</p>
+                                <p>Lunes a Viernes: 9:00 - 18:00</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <p>info@webdesignpro.es</p>
+                                <p>presupuestos@webdesignpro.es</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Horario de Atención</h4>
+                                <p>Lunes a Viernes: 9:00 - 18:00</p>
+                                <p>Sábados: 10:00 - 14:00</p>
+                                <p>Domingos: Cerrado</p>
+                            </div>
+                        </div>
+
+                        <div class="social-contact">
+                            <h4>Síguenos en Redes Sociales</h4>
+                            <div class="social-links">
+                                <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                                <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                                <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                                <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Formulario de contacto rápido -->
+                    <div class="quick-contact">
+                        <h3><i class="fas fa-envelope"></i> Contacto Rápido</h3>
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="contact-nombre">Nombre *</label>
+                                <input type="text" id="contact-nombre" name="nombre" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contact-email">Email *</label>
+                                <input type="email" id="contact-email" name="email" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contact-asunto">Asunto *</label>
+                                <select id="contact-asunto" name="asunto" required>
+                                    <option value="">Selecciona un asunto</option>
+                                    <option value="presupuesto">Solicitar Presupuesto</option>
+                                    <option value="informacion">Información General</option>
+                                    <option value="soporte">Soporte Técnico</option>
+                                    <option value="colaboracion">Colaboración</option>
+                                    <option value="otro">Otro</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contact-mensaje">Mensaje *</label>
+                                <textarea id="contact-mensaje" name="mensaje" rows="5" required placeholder="Cuéntanos sobre tu proyecto o consulta..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn-primary">
+                                <i class="fas fa-paper-plane"></i> Enviar Mensaje
+                            </button>
+                        </form>
+
+                        <div id="contact-success" class="success-message" style="display: none;">
+                            <i class="fas fa-check-circle"></i>
+                            <p>¡Mensaje enviado correctamente! Te responderemos pronto.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Mapa -->
+        <section id="map-section" class="map-section">
+            <div class="container">
+                <h3><i class="fas fa-map"></i> Nuestra Ubicación y Calculador de Rutas</h3>
+                
+                <!-- Calculador de rutas -->
+                <div class="route-calculator">
+                    <div class="route-input">
+                        <label for="client-address">Introduce tu dirección para calcular la ruta:</label>
+                        <div class="address-input-group">
+                            <input type="text" id="client-address" placeholder="Ej: Plaza Mayor, Madrid" class="address-input">
+                            <button type="button" id="calculate-route" class="btn-primary">
+                                <i class="fas fa-route"></i> Calcular Ruta
+                            </button>
+                        </div>
+                    </div>
+                    <div id="route-info" class="route-info" style="display: none;">
+                        <p><strong>Distancia:</strong> <span id="route-distance">-</span></p>
+                        <p><strong>Tiempo estimado:</strong> <span id="route-time">-</span></p>
+                    </div>
+                </div>
+
+                <!-- Mapa dinámico -->
+                <div id="map" class="map-container"></div>
+                
+                <div class="map-instructions">
+                    <p><i class="fas fa-info-circle"></i> Puedes hacer clic en el mapa para obtener direcciones desde tu ubicación hasta nuestra oficina.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Preguntas Frecuentes -->
+        <section id="faq" class="faq-section">
+            <div class="container">
+                <h3><i class="fas fa-question-circle"></i> Preguntas Frecuentes</h3>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <h4>¿Cuánto tiempo tardan en responder?</h4>
+                        <p>Normalmente respondemos en menos de 24 horas durante días laborables.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>¿Ofrecen consultas gratuitas?</h4>
+                        <p>Sí, la primera consulta para evaluar tu proyecto es completamente gratuita.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>¿Trabajan con clientes fuera de Madrid?</h4>
+                        <p>Por supuesto, trabajamos con clientes de toda España y Europa a través de videollamadas.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>¿Qué formas de pago aceptan?</h4>
+                        <p>Aceptamos transferencia bancaria, tarjeta de crédito y PayPal. Ofrecemos planes de pago flexibles.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>WebDesign Pro</h3>
+                    <p>Tu socio digital para el éxito online.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Calle de Alcalá, 123, Madrid, España</p>
+                    <p><i class="fas fa-phone"></i> +34 900 123 456</p>
+                    <p><i class="fas fa-envelope"></i> info@webdesignpro.es</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Enlaces</h3>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="galeria.html">Galería</a></li>
+                        <li><a href="presupuesto.html">Presupuesto</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="#">Política de Privacidad</a></li>
+                        <li><a href="#">Términos de Uso</a></li>
+                        <li><a href="#">Aviso Legal</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 WebDesign Pro. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="../js/contact.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>

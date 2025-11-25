@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebDesign Pro - Inicio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header con navegación fija -->
+    <header id="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <!-- Logo -->
+                <div class="logo">
+                    <h1><i class="fas fa-code"></i> WebDesign Pro</h1>
+                </div>
+                
+                <!-- Menú de navegación -->
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link active">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="views/galeria.html" class="nav-link">Galería</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="views/presupuesto.html" class="nav-link">Presupuesto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="views/contacto.html" class="nav-link">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Contenido principal -->
+    <main>
+        <!-- Sección Hero/Bienvenida -->
+        <section id="hero" class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <h2>Diseño Web Profesional</h2>
+                    <p>Creamos sitios web únicos y modernos para hacer crecer tu negocio en el mundo digital.</p>
+                    <a href="views/presupuesto.html" class="btn-primary">Solicitar Presupuesto</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Servicios -->
+        <section id="servicios" class="services-section">
+            <div class="container">
+                <h2>Nuestros Servicios</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <i class="fas fa-laptop-code"></i>
+                        <h3>Desarrollo Web</h3>
+                        <p>Sitios web responsivos y modernos adaptados a todas las pantallas.</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-paint-brush"></i>
+                        <h3>Diseño UI/UX</h3>
+                        <p>Interfaces atractivas y experiencias de usuario optimizadas.</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-shopping-cart"></i>
+                        <h3>E-commerce</h3>
+                        <p>Tiendas online completas para vender tus productos en internet.</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-mobile-alt"></i>
+                        <h3>Apps Móviles</h3>
+                        <p>Aplicaciones web progresivas para dispositivos móviles.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Sobre Nosotros -->
+        <section id="sobre-nosotros" class="about-section">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2>Sobre WebDesign Pro</h2>
+                        <p>Somos una empresa especializada en diseño y desarrollo web con más de 5 años de experiencia en el sector. Nuestro equipo de profesionales se dedica a crear soluciones digitales innovadoras y efectivas.</p>
+                        <p>Trabajamos con las últimas tecnologías y tendencias de diseño para asegurar que tu presencia online sea exitosa y competitiva.</p>
+                        <div class="stats">
+                            <div class="stat">
+                                <h3>50+</h3>
+                                <p>Proyectos Completados</p>
+                            </div>
+                            <div class="stat">
+                                <h3>30+</h3>
+                                <p>Clientes Satisfechos</p>
+                            </div>
+                            <div class="stat">
+                                <h3>100%</h3>
+                                <p>Proyectos Entregados</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <img src="img/equipo.jpg" alt="Nuestro equipo" style="width:100%; height:300px; background-color:#e0e0e0; display:flex; align-items:center; justify-content:center; color:#666;">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Noticias (carga desde JSON) -->
+        <section id="noticias" class="news-section">
+            <div class="container">
+                <h2>Últimas Noticias</h2>
+                <div id="news-container" class="news-grid">
+                    <!-- Las noticias se cargarán aquí dinámicamente -->
+                    <div class="loading">Cargando noticias...</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>WebDesign Pro</h3>
+                    <p>Tu socio digital para el éxito online.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/"><i class="fab fa-facebook"></i></a>
+                        <a href="https://twitter.com/"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Calle Falsa 123, Madrid, España</p>
+                    <p><i class="fas fa-phone"></i> +34 900 123 456</p>
+                    <p><i class="fas fa-envelope"></i> info@webdesignpro.es</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Enlaces</h3>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="galeria.html">Galería</a></li>
+                        <li><a href="presupuesto.html">Presupuesto</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="#">Política de Privacidad</a></li>
+                        <li><a href="#">Términos de Uso</a></li>
+                        <li><a href="#">Aviso Legal</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 WebDesign Pro. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>
